@@ -1,8 +1,7 @@
 import { useState } from 'react'
 import './App.css'
-import { AirBnb } from './airBnb'
-import { imagenes } from './airBnb'
-import { H1 } from './h1'
+import { AirBnb } from './airBnb.jsx'
+import { imagenes } from './airBnb.jsx'
 
 
 const cartsAirbnb = [
