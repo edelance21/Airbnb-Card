@@ -1,0 +1,67 @@
+/* #root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0;
+  text-align: center;
+  display: flex;
+  gap: 3rem;
+} */
+
+.titulo {
+  font-size: 2rem;
+}
+
+.subtitulo {
+  font-size: 1.3rem;
+}
+
+.div-carts span {
+  color: rgba(255, 255, 255, 0.54);
+  display: flex;
+  flex-direction: column;
+}
+
+/* .div-h1{
+  border: 1px solid black;
+} */
+
+
+.div-carts img {
+  width: 14rem;
+  height: 10rem;
+  border-radius: 10px;
+}
+
+button{
+  cursor: pointer;
+  width: 8rem;
+  height: 2rem;
+  border: none;
+  border-radius: 0.2rem;
+}
+
+.botonReservado {
+  background-color: rgb(100, 2, 2);
+  font-size: 0.9rem;
+}
+
+.botonReservaYa{
+  background-color: green;
+  font-size: 0.9rem;
+}
+
+.botonReservado:hover {
+  background-color: rgb(70, 3, 3);
+}
+
+.botonReservaYa:hover{
+  background-color: rgb(3, 74, 3);
+}
+
+@media (min-width: 320px) {
+ 
+  .titulo, .subtitulo{
+    text-align: center;
+  }
+
+} 
